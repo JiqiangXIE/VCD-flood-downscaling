@@ -82,8 +82,6 @@ CG-Nearest replicates the coarse mean. CG-CostGrow uses the study implementation
 
 ### Evaluation and alignment
 
-**Carlisle grid placement affects the scores.** The default `--alignment centered` follows the Zenodo crop offsets. The earlier evaluation used zero offsets and applied its evaluation window before reconstruction. Use `--alignment original` only to audit those historical results. At 100 m the correct origin is fine row 8, column 8 (zero-based). Shenzhen has no remainder. Avoid mixing scores across alignments.
-
 The Carlisle evaluation window is `[8:588, 8:928]` in Python indexing, intersected with the available coarse footprint. Shenzhen uses the fine land mask. The centered workflow computes depths over complete valid blocks before applying the scoring window. The historical workflow can truncate edge blocks. Check the common spatial support before comparing resolutions.
 
 CSI counts hits, misses and false alarms over all eligible cell–time pairs per event at depth ≥ 0.15 m. R² and RMSE use only reference depths ≥ 0.15 m. The Carlisle 0.10 m threshold in the archived training metadata was used for monitoring. Compare events by their unweighted mean and sample standard deviation. Undefined scores are NaN. Event scores differ from peak-extent metrics.
