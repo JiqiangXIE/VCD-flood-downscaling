@@ -1,0 +1,49 @@
+{
+  "arch": "fno",
+  "hp": {
+    "hidden": 20,
+    "layers": 4,
+    "lstm_hidden": 32,
+    "unet_base": 48,
+    "unet_depth": 3,
+    "unet_ks": 5,
+    "modes_h": 7,
+    "modes_w": 11,
+    "lambda_c_m": 456.0,
+    "pad_domain_m": [
+      3000.0,
+      4800.0
+    ]
+  },
+  "epochs": 200,
+  "chunk": 50,
+  "lr": 0.004,
+  "wd": 0.0001,
+  "warmup": 5,
+  "clip": 1.0,
+  "seed": 42,
+  "train": [
+    "Run2",
+    "Run3",
+    "Run5",
+    "Run6",
+    "Run7"
+  ],
+  "test": [
+    "2005",
+    "2015",
+    "Run4",
+    "Run9"
+  ],
+  "n_param": 2939413,
+  "norm": "affine",
+  "csi_thr_m": 0.1,
+  "depth_scale_m": 8.74915885925293,
+  "coarse_m": 200,
+  "fine_m": 5,
+  "factor": 40,
+  "cin": 2,
+  "site": "carlisle",
+  "run": "L200_fno_base_s42",
+  "scope": "Fig4"
+}
